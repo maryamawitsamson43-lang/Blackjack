@@ -1,0 +1,39 @@
+#whole{ 
+    display: grid;
+    justify-content: center;
+    align-items: center ;
+    
+}
+#dealer{
+    display: block;
+    
+}
+
+#player{
+    display: block;}
+
+#hand1{
+   
+    margin-bottom: 20px; margin-right: 20px;}
+
+
+#box1,#box2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    display: inline-block;
+   
+}
+#box3, #box4{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+#box3{
+    margin-right: 20px;
+}
+#box1{
+    margin-right: 20px;
+}

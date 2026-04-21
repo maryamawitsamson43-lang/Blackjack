@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; justify-content: center; padding: 20px; background-color: #f4f7f6; }
+    .diagram-container { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .actors { display: flex; justify-content: space-around; margin-bottom: 20px; position: relative; }
+    .actor { text-align: center; width: 120px; font-weight: bold; padding: 10px; border: 2px solid #333; background: #e3f2fd; z-index: 2; }
+    .lifeline { position: absolute; top: 45px; bottom: -450px; width: 2px; border-left: 2px dashed #999; z-index: 1; }
+    .advisor-line { left: 60px; }
+    .system-line { right: 60px; }
+    
+    .messages { position: relative; margin-top: 40px; width: 500px; height: 400px; }
+    .msg { position: absolute; width: 100%; display: flex; align-items: center; }
+    .text { font-size: 13px; margin-bottom: 5px; position: absolute; width: 100%; text-align: center; }
+    .arrow { height: 2px; background: #333; position: relative; flex-grow: 1; }
+    .arrow::after { content: ''; position: absolute; right: 0; top: -4px; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 8px solid #333; }
+    .reverse .arrow::after { left: 0; right: auto; border-left: none; border-right: 8px solid #333; }
+    
+    /* Step Positions */
+    .step-1 { top: 20px; }
+    .step-2 { top: 80px; }
+    .step-3 { top: 140px; }
+    .step-4 { top: 200px; }
+    .step-5 { top: 260px; }
+    .step-6 { top: 320px; }
+</style>
+</head>
+<body>
+
+<div class="diagram-container">
+    <h2 style="text-align:center;">Sequence Diagram: Comment Document</h2>
+    <div class="actors">
+        <div class="actor">Advisor</div>
+        <div class="actor">System</div>
+        <div class="lifeline advisor-line"></div>
+        <div class="lifeline system-line"></div>
+    </div>
+
+    <div class="messages">
+        <!-- Step 1 -->
+        <div class="msg step-1">
+            <span class="text">1. Click "Comment Document"</span>
+            <div class="arrow"></div>
+        </div>
+        <!-- Step 2 -->
+        <div class="msg step-2 reverse">
+            <span class="text">2. Display List of Documents</span>
+            <div class="arrow"></div>
+        </div>
+        <!-- Step 3 -->
+        <div class="msg step-3">
+            <span class="text">3. Select Specific Document</span>
+            <div class="arrow"></div>
+        </div>
+        <!-- Step 4 -->
+        <div class="msg step-4 reverse">
+            <span class="text">4. Display Comment Form</span>
+            <div class="arrow"></div>
+        </div>
+        <!-- Step 5 -->
+        <div class="msg step-5">
+            <span class="text">5. Fill Form & Click Submit</span>
+            <div class="arrow"></div>
+        </div>
+        <!-- Step 6 -->
+        <div class="msg step-6 reverse">
+            <span class="text">6. Add Comment & Show Confirmation</span>
+            <div class="arrow"></div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
